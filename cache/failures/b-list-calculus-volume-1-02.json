@@ -1,0 +1,6 @@
+{
+  "request": "b-list-calculus-volume-1-02",
+  "exception_type": "RuntimeError",
+  "elapsed_seconds": 150.9,
+  "estimated_prompt_tokens": 212996
+}

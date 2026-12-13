@@ -1,0 +1,21 @@
+{
+  "request": "a-whole",
+  "prompt_sha256": "5e6070c5db8d7f5eba25dfb7a2f32a689b0f7db45c746bd795d32386154c8158",
+  "estimated_prompt_tokens": 3504186,
+  "model": "subq-savant-latest",
+  "max_output": 36000,
+  "reasoning_effort": "low",
+  "elapsed_seconds": 712.1,
+  "usage": {
+    "prompt_tokens": 3418381,
+    "completion_tokens": 36000,
+    "total_tokens": 3454381,
+    "prompt_tokens_details": {
+      "cached_tokens": 3418368
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 36000
+    }
+  },
+  "text": null
+}

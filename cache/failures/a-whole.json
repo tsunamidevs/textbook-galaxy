@@ -1,0 +1,6 @@
+{
+  "request": "a-whole",
+  "exception_type": "RuntimeError",
+  "elapsed_seconds": 152.2,
+  "estimated_prompt_tokens": 3504186
+}

@@ -1,0 +1,21 @@
+{
+  "request": "b-list-calculus-volume-3-01",
+  "prompt_sha256": "e08fc7c38a467add0ed8ef954770079e658307a4535656d73a292f168e35c78e",
+  "estimated_prompt_tokens": 309338,
+  "model": "subq-savant-latest",
+  "max_output": 28000,
+  "reasoning_effort": "low",
+  "elapsed_seconds": 296.7,
+  "usage": {
+    "prompt_tokens": 295222,
+    "completion_tokens": 28000,
+    "total_tokens": 323222,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 28000
+    }
+  },
+  "text": null
+}

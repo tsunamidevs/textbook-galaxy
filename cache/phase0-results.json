@@ -1,0 +1,1555 @@
+{
+  "A": {
+    "candidates": 32,
+    "malformed_lines": 0,
+    "verified": 16,
+    "rejected": {
+      "quote mismatch": 16
+    },
+    "usage": {
+      "prompt_tokens": 3418381,
+      "completion_tokens": 26546,
+      "total_tokens": 3444927,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 23743
+      }
+    }
+  },
+  "B": {
+    "candidates": 193,
+    "malformed_lines": 0,
+    "verified": 111,
+    "rejected": {
+      "quote mismatch": 76,
+      "same book": 1,
+      "unknown section": 5
+    },
+    "usage": {
+      "prompt_tokens": 154605,
+      "completion_tokens": 90992,
+      "total_tokens": 245597,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 74999
+      }
+    },
+    "supported_by_concept_lists": 111
+  },
+  "overlap": 0,
+  "A_only": 16,
+  "B_only": 111,
+  "baseline_lists": [
+    {
+      "request": "b-list-calculus-volume-1-01",
+      "usage": {
+        "prompt_tokens": 223877,
+        "completion_tokens": 21956,
+        "total_tokens": 245833,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 13763
+        }
+      },
+      "concept_rows": 140,
+      "malformed_lines": 0
+    },
+    {
+      "request": "b-list-calculus-volume-1-02",
+      "usage": {
+        "prompt_tokens": 204394,
+        "completion_tokens": 16014,
+        "total_tokens": 220408,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8607
+        }
+      },
+      "concept_rows": 142,
+      "malformed_lines": 0
+    },
+    {
+      "request": "b-list-calculus-volume-2-01",
+      "usage": {
+        "prompt_tokens": 222559,
+        "completion_tokens": 23048,
+        "total_tokens": 245607,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 17232
+        }
+      },
+      "concept_rows": 130,
+      "malformed_lines": 0
+    },
+    {
+      "request": "b-list-calculus-volume-2-02",
+      "usage": {
+        "prompt_tokens": 209692,
+        "completion_tokens": 20094,
+        "total_tokens": 229786,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 13099
+        }
+      },
+      "concept_rows": 148,
+      "malformed_lines": 0
+    },
+    {
+      "request": "b-list-calculus-volume-3-01",
+      "usage": {
+        "prompt_tokens": 210549,
+        "completion_tokens": 21189,
+        "total_tokens": 231738,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 14218
+        }
+      },
+      "concept_rows": 149,
+      "malformed_lines": 0
+    },
+    {
+      "request": "b-list-calculus-volume-3-02",
+      "usage": {
+        "prompt_tokens": 210520,
+        "completion_tokens": 45176,
+        "total_tokens": 255696,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 34965
+        }
+      },
+      "concept_rows": 160,
+      "malformed_lines": 0
+    },
+    {
+      "request": "b-list-calculus-volume-3-03",
+      "usage": {
+        "prompt_tokens": 146382,
+        "completion_tokens": 17166,
+        "total_tokens": 163548,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 9283
+        }
+      },
+      "concept_rows": 151,
+      "malformed_lines": 0
+    },
+    {
+      "request": "b-list-chemistry-2e-01",
+      "usage": {
+        "prompt_tokens": 233305,
+        "completion_tokens": 54733,
+        "total_tokens": 288038,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 46641
+        }
+      },
+      "concept_rows": 160,
+      "malformed_lines": 0
+    },
+    {
+      "request": "b-list-chemistry-2e-02",
+      "usage": {
+        "prompt_tokens": 232002,
+        "completion_tokens": 31910,
+        "total_tokens": 263912,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 20643
+        }
+      },
+      "concept_rows": 206,
+      "malformed_lines": 0
+    },
+    {
+      "request": "b-list-chemistry-2e-03",
+      "usage": {
+        "prompt_tokens": 188069,
+        "completion_tokens": 42827,
+        "total_tokens": 230896,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32384
+        }
+      },
+      "concept_rows": 175,
+      "malformed_lines": 0
+    },
+    {
+      "request": "b-list-university-physics-volume-1-01",
+      "usage": {
+        "prompt_tokens": 284239,
+        "completion_tokens": 31452,
+        "total_tokens": 315691,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 22814
+        }
+      },
+      "concept_rows": 162,
+      "malformed_lines": 0
+    },
+    {
+      "request": "b-list-university-physics-volume-1-02",
+      "usage": {
+        "prompt_tokens": 288372,
+        "completion_tokens": 37347,
+        "total_tokens": 325719,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 27634
+        }
+      },
+      "concept_rows": 145,
+      "malformed_lines": 0
+    },
+    {
+      "request": "b-list-university-physics-volume-2-01",
+      "usage": {
+        "prompt_tokens": 232585,
+        "completion_tokens": 40201,
+        "total_tokens": 272786,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 26960
+        }
+      },
+      "concept_rows": 280,
+      "malformed_lines": 0
+    },
+    {
+      "request": "b-list-university-physics-volume-2-02",
+      "usage": {
+        "prompt_tokens": 207586,
+        "completion_tokens": 48956,
+        "total_tokens": 256542,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 39905
+        }
+      },
+      "concept_rows": 161,
+      "malformed_lines": 0
+    },
+    {
+      "request": "b-list-university-physics-volume-3-01",
+      "usage": {
+        "prompt_tokens": 177300,
+        "completion_tokens": 24837,
+        "total_tokens": 202137,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 16211
+        }
+      },
+      "concept_rows": 169,
+      "malformed_lines": 1
+    },
+    {
+      "request": "b-list-university-physics-volume-3-02",
+      "usage": {
+        "prompt_tokens": 154436,
+        "completion_tokens": 26844,
+        "total_tokens": 181280,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 14408
+        }
+      },
+      "concept_rows": 259,
+      "malformed_lines": 0
+    }
+  ],
+  "section_pairs": {
+    "A": 15,
+    "B": 104,
+    "overlap": 2
+  },
+  "review_sample": [
+    {
+      "row": [
+        "vector addition for forces",
+        "university-physics-volume-1:m58295",
+        "Since force is a vector, it adds just like other vectors.",
+        "vector addition",
+        "calculus-volume-3:b010",
+        "The sum of two vectors v and w can be constructed graphically by placing the initial point of w at the terminal point of v."
+      ],
+      "section_titles": [
+        "Forces",
+        "2.1. Vectors in the Plane*"
+      ]
+    },
+    {
+      "row": [
+        "standing waves in de Broglie's explanation",
+        "chemistry-2e:m68733",
+        "de Broglie argued that Bohr’s assumption of quantization can be explained if the electron is considered not as a particle, but rather as a circular standing wave",
+        "standing wave",
+        "university-physics-volume-1:m58373",
+        "The resultant looks like a wave standing in place and, thus, is called a standing wave."
+      ],
+      "section_titles": [
+        "Development of Quantum Theory",
+        "Standing Waves and Resonance"
+      ]
+    },
+    {
+      "row": [
+        "binomial expansion in relativistic energy",
+        "university-physics-volume-3:m58572",
+        "To show that the expression for K_(rel) reduces to the classical expression for kinetic energy at low speeds, we use the binomial expansion",
+        "binomial series",
+        "calculus-volume-2:b050",
+        "For any real number r, the Maclaurin series for f(x) = (1 + x)r is the binomial series."
+      ],
+      "section_titles": [
+        "Relativistic Energy",
+        "6.4. Working with Taylor Series*"
+      ]
+    },
+    {
+      "row": [
+        "polar coordinates in rotational kinematics",
+        "university-physics-volume-1:m58326",
+        "The angle θ, the angular position of the particle along its path, has units of radians (rad).",
+        "polar coordinates",
+        "calculus-volume-2:b055",
+        "Each point (x, y) in the Cartesian coordinate system can therefore be represented as an ordered pair (r, θ) in the polar coordinate system."
+      ],
+      "section_titles": [
+        "Rotational Variables",
+        "7.3. Polar Coordinates*"
+      ]
+    },
+    {
+      "row": [
+        "first-order integrated rate law in radioactive decay",
+        "university-physics-volume-3:m58609",
+        "Integrating both sides of the equation, and defining N_(0) to be the number of nuclei at t = 0, we obtain",
+        "first-order integrated rate law",
+        "chemistry-2e:m68791",
+        "Integration of the rate law for a simple first-order reaction (rate = k[A]) results in an equation describing how the reactant concentration varies with time"
+      ],
+      "section_titles": [
+        "Radioactive Decay",
+        "Integrated Rate Laws"
+      ]
+    },
+    {
+      "row": [
+        "ionization energy in ionic bonding",
+        "university-physics-volume-3:m58592",
+        "5.14 eV of energy is required to remove this one electron from the sodium atom",
+        "first ionization energy",
+        "chemistry-2e:m68735",
+        "The amount of energy required to remove the most loosely bound electron from a gaseous atom in its ground state is called its first ionization energy"
+      ],
+      "section_titles": [
+        "Types of Molecular Bonds",
+        "Periodic Variations in Element Properties"
+      ]
+    },
+    {
+      "row": [
+        "derivative",
+        "university-physics-volume-1:m58283",
+        "The instantaneous velocity of an object is the limit of the average velocity as the elapsed time approaches zero, or the derivative of x with respect to t",
+        "derivative of a function at a point",
+        "calculus-volume-1:b017",
+        "The derivative of the function f(x) at a, denoted by f′(a), is defined by"
+      ],
+      "section_titles": [
+        "Instantaneous Velocity and Speed",
+        "3.1. Defining the Derivative*"
+      ]
+    },
+    {
+      "row": [
+        "logarithmic function in pH",
+        "chemistry-2e:m68804",
+        "The pH of a solution is therefore defined as shown here, where [H_(3)O^(+)] is the molar concentration of hydronium ion in the solution",
+        "logarithmic function",
+        "calculus-volume-1:b007",
+        "the logarithmic function with base b, denoted logb, has domain (0, ∞) and range (−∞, ∞), and satisfies"
+      ],
+      "section_titles": [
+        "pH and pOH",
+        "1.5. Exponential and Logarithmic Functions*"
+      ]
+    },
+    {
+      "row": [
+        "vapor pressure in phase changes",
+        "university-physics-volume-2:m58388",
+        "Liquid in a closed container at a fixed temperature evaporates until the pressure of the gas reaches a certain value, called the vapor pressure",
+        "vapor pressure",
+        "chemistry-2e:m68768",
+        "The pressure exerted by the vapor in equilibrium with a liquid in a closed container at a given temperature is called the liquid’s vapor pressure"
+      ],
+      "section_titles": [
+        "Phase Changes",
+        "Phase Transitions"
+      ]
+    },
+    {
+      "row": [
+        "electron affinity in ionic bonding",
+        "university-physics-volume-3:m58592",
+        "The energy given up by the chlorine atom in this process is 3.62 eV.",
+        "electron affinity",
+        "chemistry-2e:m68735",
+        "The electron affinity (EA) is the energy change for the process of adding an electron to a gaseous atom to form an anion"
+      ],
+      "section_titles": [
+        "Types of Molecular Bonds",
+        "Periodic Variations in Element Properties"
+      ]
+    },
+    {
+      "row": [
+        "cross product",
+        "university-physics-volume-2:m58739",
+        "we define the magnetic field strength B based on the magnetic force F^(→) on a charge q moving at velocity v^(→) as the cross product of the velocity and magnetic field",
+        "cross product",
+        "calculus-volume-3:b013",
+        "In this section, we develop an operation called the cross product, which allows us to find a vector orthogonal to two given vectors."
+      ],
+      "section_titles": [
+        "Magnetic Fields and Lines",
+        "2.4. The Cross Product*"
+      ]
+    },
+    {
+      "row": [
+        "Avogadro's number in activity calculations",
+        "university-physics-volume-3:m58609",
+        "Using Avogadro’s number N_(A) = 6.022 × 10^(23) atoms/mol, we find the initial number of nuclei in 1.00 g of the material",
+        "mole concept",
+        "chemistry-2e:m68700",
+        "A mole of substance is that amount in which there are 6.02214076 × 10^(23) discrete entities (atoms or molecules)."
+      ],
+      "section_titles": [
+        "Radioactive Decay",
+        "Formula Mass and the Mole Concept"
+      ]
+    },
+    {
+      "row": [
+        "intermolecular forces in viscosity",
+        "university-physics-volume-1:m58359",
+        "The difference is fluid friction, both within the fluid itself and between the fluid and its surroundings. We call this property of fluids viscosity.",
+        "intermolecular forces",
+        "chemistry-2e:m68764",
+        "The IMFs between the molecules of a liquid, the size and shape of the molecules, and the temperature determine how easily a liquid flows."
+      ],
+      "section_titles": [
+        "Viscosity and Turbulence",
+        "Properties of Liquids"
+      ]
+    },
+    {
+      "row": [
+        "ellipse in Kepler's first law",
+        "university-physics-volume-1:m58350",
+        "Kepler’s first law states that every planet moves along an ellipse, with the Sun located at a focus of the ellipse.",
+        "ellipse",
+        "calculus-volume-2:b057",
+        "An ellipse is the set of all points for which the sum of their distances from two fixed points (the foci) is constant."
+      ],
+      "section_titles": [
+        "Kepler's Laws of Planetary Motion",
+        "7.5. Conic Sections*"
+      ]
+    },
+    {
+      "row": [
+        "electric flux as a scalar product",
+        "university-physics-volume-2:m58423",
+        "we can define the electric flux of a uniform electric field through a flat area as the scalar product of the electric field and the area vector",
+        "dot product yields a scalar",
+        "calculus-volume-3:b012",
+        "When two vectors are combined under addition or subtraction, the result is a vector. When two vectors are combined using the dot product, the result is a scalar."
+      ],
+      "section_titles": [
+        "Electric Flux",
+        "2.3. The Dot Product*"
+      ]
+    },
+    {
+      "row": [
+        "derivative of sine and cosine in the wave equation",
+        "university-physics-volume-1:m58369",
+        "The velocity of the medium, which is perpendicular to the wave velocity in a transverse wave, can be found by taking the partial derivative of the position equation with respect to time.",
+        "derivatives of sine and cosine",
+        "calculus-volume-1:b021",
+        "The derivative of the sine function is the cosine and the derivative of the cosine function is the negative sine."
+      ],
+      "section_titles": [
+        "Mathematics of Waves",
+        "3.5. Derivatives of Trigonometric Functions*"
+      ]
+    }
+  ],
+  "verified_A": [
+    [
+      "derivative",
+      "university-physics-volume-1:m58283",
+      "The instantaneous velocity of an object is the limit of the average velocity as the elapsed time approaches zero, or the derivative of x with respect to t",
+      "derivative of a function at a point",
+      "calculus-volume-1:b017",
+      "The derivative of the function f(x) at a, denoted by f′(a), is defined by"
+    ],
+    [
+      "cross product",
+      "university-physics-volume-2:m58739",
+      "we define the magnetic field strength B based on the magnetic force F^(→) on a charge q moving at velocity v^(→) as the cross product of the velocity and magnetic field",
+      "cross product",
+      "calculus-volume-3:b013",
+      "In this section, we develop an operation called the cross product, which allows us to find a vector orthogonal to two given vectors."
+    ],
+    [
+      "binomial expansion in relativistic energy",
+      "university-physics-volume-3:m58572",
+      "To show that the expression for K_(rel) reduces to the classical expression for kinetic energy at low speeds, we use the binomial expansion",
+      "binomial series",
+      "calculus-volume-2:b050",
+      "For any real number r, the Maclaurin series for f(x) = (1 + x)r is the binomial series."
+    ],
+    [
+      "vector addition for forces",
+      "university-physics-volume-1:m58295",
+      "Since force is a vector, it adds just like other vectors.",
+      "vector addition",
+      "calculus-volume-3:b010",
+      "The sum of two vectors v and w can be constructed graphically by placing the initial point of w at the terminal point of v."
+    ],
+    [
+      "logarithmic function in pH",
+      "chemistry-2e:m68804",
+      "The pH of a solution is therefore defined as shown here, where [H_(3)O^(+)] is the molar concentration of hydronium ion in the solution",
+      "logarithmic function",
+      "calculus-volume-1:b007",
+      "the logarithmic function with base b, denoted logb, has domain (0, ∞) and range (−∞, ∞), and satisfies"
+    ],
+    [
+      "derivative of sine and cosine in the wave equation",
+      "university-physics-volume-1:m58369",
+      "The velocity of the medium, which is perpendicular to the wave velocity in a transverse wave, can be found by taking the partial derivative of the position equation with respect to time.",
+      "derivatives of sine and cosine",
+      "calculus-volume-1:b021",
+      "The derivative of the sine function is the cosine and the derivative of the cosine function is the negative sine."
+    ],
+    [
+      "polar coordinates in rotational kinematics",
+      "university-physics-volume-1:m58326",
+      "The angle θ, the angular position of the particle along its path, has units of radians (rad).",
+      "polar coordinates",
+      "calculus-volume-2:b055",
+      "Each point (x, y) in the Cartesian coordinate system can therefore be represented as an ordered pair (r, θ) in the polar coordinate system."
+    ],
+    [
+      "ellipse in Kepler's first law",
+      "university-physics-volume-1:m58350",
+      "Kepler’s first law states that every planet moves along an ellipse, with the Sun located at a focus of the ellipse.",
+      "ellipse",
+      "calculus-volume-2:b057",
+      "An ellipse is the set of all points for which the sum of their distances from two fixed points (the foci) is constant."
+    ],
+    [
+      "electric flux as a scalar product",
+      "university-physics-volume-2:m58423",
+      "we can define the electric flux of a uniform electric field through a flat area as the scalar product of the electric field and the area vector",
+      "dot product yields a scalar",
+      "calculus-volume-3:b012",
+      "When two vectors are combined under addition or subtraction, the result is a vector. When two vectors are combined using the dot product, the result is a scalar."
+    ],
+    [
+      "first-order integrated rate law in radioactive decay",
+      "university-physics-volume-3:m58609",
+      "Integrating both sides of the equation, and defining N_(0) to be the number of nuclei at t = 0, we obtain",
+      "first-order integrated rate law",
+      "chemistry-2e:m68791",
+      "Integration of the rate law for a simple first-order reaction (rate = k[A]) results in an equation describing how the reactant concentration varies with time"
+    ],
+    [
+      "Avogadro's number in activity calculations",
+      "university-physics-volume-3:m58609",
+      "Using Avogadro’s number N_(A) = 6.022 × 10^(23) atoms/mol, we find the initial number of nuclei in 1.00 g of the material",
+      "mole concept",
+      "chemistry-2e:m68700",
+      "A mole of substance is that amount in which there are 6.02214076 × 10^(23) discrete entities (atoms or molecules)."
+    ],
+    [
+      "intermolecular forces in viscosity",
+      "university-physics-volume-1:m58359",
+      "The difference is fluid friction, both within the fluid itself and between the fluid and its surroundings. We call this property of fluids viscosity.",
+      "intermolecular forces",
+      "chemistry-2e:m68764",
+      "The IMFs between the molecules of a liquid, the size and shape of the molecules, and the temperature determine how easily a liquid flows."
+    ],
+    [
+      "vapor pressure in phase changes",
+      "university-physics-volume-2:m58388",
+      "Liquid in a closed container at a fixed temperature evaporates until the pressure of the gas reaches a certain value, called the vapor pressure",
+      "vapor pressure",
+      "chemistry-2e:m68768",
+      "The pressure exerted by the vapor in equilibrium with a liquid in a closed container at a given temperature is called the liquid’s vapor pressure"
+    ],
+    [
+      "standing waves in de Broglie's explanation",
+      "chemistry-2e:m68733",
+      "de Broglie argued that Bohr’s assumption of quantization can be explained if the electron is considered not as a particle, but rather as a circular standing wave",
+      "standing wave",
+      "university-physics-volume-1:m58373",
+      "The resultant looks like a wave standing in place and, thus, is called a standing wave."
+    ],
+    [
+      "electron affinity in ionic bonding",
+      "university-physics-volume-3:m58592",
+      "The energy given up by the chlorine atom in this process is 3.62 eV.",
+      "electron affinity",
+      "chemistry-2e:m68735",
+      "The electron affinity (EA) is the energy change for the process of adding an electron to a gaseous atom to form an anion"
+    ],
+    [
+      "ionization energy in ionic bonding",
+      "university-physics-volume-3:m58592",
+      "5.14 eV of energy is required to remove this one electron from the sodium atom",
+      "first ionization energy",
+      "chemistry-2e:m68735",
+      "The amount of energy required to remove the most loosely bound electron from a gaseous atom in its ground state is called its first ionization energy"
+    ]
+  ],
+  "verified_B": [
+    [
+      "work as a scalar product",
+      "university-physics-volume-1:m58280",
+      "the work that a force (a vector) performs on an object while causing its displacement (a vector) is defined as a scalar product of the force vector with the displacement vector",
+      "dot product",
+      "calculus-volume-3:b012",
+      "The dot product of vectors u = 〈u1, u2, u3 〉and v = 〈v1, v2, v3 〉is given by the sum of the products of the components"
+    ],
+    [
+      "torque as a vector product",
+      "university-physics-volume-1:m58280",
+      "in describing rotations, a vector quantity called torque is defined as a vector product of an applied force (a vector) and its distance from pivot to force (a vector)",
+      "cross product",
+      "calculus-volume-3:b013",
+      "In this section, we develop an operation called the cross product, which allows us to find a vector orthogonal to two given vectors."
+    ],
+    [
+      "magnetic force as a vector product",
+      "university-physics-volume-1:m58280",
+      "The magnetic force vector is proportional to the vector product of the velocity vector with the magnetic field vector",
+      "cross product",
+      "calculus-volume-3:b013",
+      "In this section, we develop an operation called the cross product, which allows us to find a vector orthogonal to two given vectors."
+    ],
+    [
+      "Poynting vector",
+      "university-physics-volume-2:m58500",
+      "The cross-product of E^(→) and B^(→) points in the direction perpendicular to both vectors.",
+      "cross product",
+      "calculus-volume-3:b013",
+      "In this section, we develop an operation called the cross product, which allows us to find a vector orthogonal to two given vectors."
+    ],
+    [
+      "power delivered by a force",
+      "university-physics-volume-1:m58310",
+      "The power delivered by a force, acting on a moving particle, is the dot product of the force and the particle’s velocity.",
+      "dot product",
+      "calculus-volume-3:b012",
+      "The dot product of vectors u = 〈u1, u2, u3 〉and v = 〈v1, v2, v3 〉is given by the sum of the products of the components"
+    ],
+    [
+      "Ampere's law and enclosed current",
+      "university-physics-volume-2:m58465",
+      "Only currents inside the path of integration need be considered.",
+      "vector line integral",
+      "calculus-volume-3:b045",
+      "The vector line integral of vector field F along oriented smooth curve C is"
+    ],
+    [
+      "Equipotentials perpendicular to field lines",
+      "university-physics-volume-2:m58723",
+      "equipotential lines are always perpendicular to electric field lines.",
+      "gradient normal to level curve",
+      "calculus-volume-3:b030",
+      "If ∇f(x0, y0) ≠0, then ∇f(x0, y0) is normal to the level curve of f at (x0, y0)."
+    ],
+    [
+      "instantaneous velocity",
+      "university-physics-volume-1:m58283",
+      "The instantaneous velocity of an object is the limit of the average velocity as the elapsed time approaches zero, or the derivative of x with respect to t",
+      "derivative at a point",
+      "calculus-volume-1:b017",
+      "The derivative of the function f(x) at a, denoted by f′(a), is defined by"
+    ],
+    [
+      "Force from potential energy",
+      "university-physics-volume-1:m58313",
+      "the component of a conservative force, in a particular direction, equals the negative of the derivative of the corresponding potential energy, with respect to a displacement in that direction.",
+      "derivative at a point",
+      "calculus-volume-1:b017",
+      "The derivative of the function f(x) at a, denoted by f′(a), is defined by"
+    ],
+    [
+      "Power",
+      "university-physics-volume-1:m58310",
+      "Power is defined as the rate of doing work, or the limit of the average power for time intervals approaching zero",
+      "derivative at a point",
+      "calculus-volume-1:b017",
+      "The derivative of the function f(x) at a, denoted by f′(a), is defined by"
+    ],
+    [
+      "Integration to recover velocity and position",
+      "university-physics-volume-1:m58287",
+      "If acceleration a(t) is known, we can use integral calculus to derive expressions for velocity v(t) and position x(t).",
+      "indefinite integral",
+      "calculus-volume-1:b037",
+      "Given a function f, the indefinite integral of f, denoted ∫f(x)dx, is the most general antiderivative of f."
+    ],
+    [
+      "Inductive time constant",
+      "university-physics-volume-2:m58752",
+      "The time constant τ_(L) tells us how rapidly the current increases to its final value.",
+      "exponential growth model",
+      "calculus-volume-2:b019",
+      "Systems that exhibit exponential growth increase according to the mathematical model"
+    ],
+    [
+      "Calorimetry energy balance",
+      "university-physics-volume-2:m58387",
+      "the heat gained by the colder object must equal the heat lost by the hotter object, due to conservation of energy",
+      "law of conservation of energy",
+      "chemistry-2e:m68724",
+      "during a chemical or physical change, energy can be neither created nor destroyed, although it can be changed in form."
+    ],
+    [
+      "Standard entropy change",
+      "chemistry-2e:m68818",
+      "Δ S ° = ∑ ν S ° (products) − ∑ ν S ° (reactants)",
+      "Entropy as state function",
+      "university-physics-volume-2:m58407",
+      "Entropy, like internal energy, is therefore a state function."
+    ],
+    [
+      "Boltzmann entropy equation",
+      "chemistry-2e:m68817",
+      "The relation between a system’s entropy and the number of possible microstates is",
+      "Entropy and disorder",
+      "university-physics-volume-2:m58408",
+      "entropy can be related to how disordered or randomized a system is"
+    ],
+    [
+      "Kinetic molecular theory",
+      "chemistry-2e:m68758",
+      "The kinetic molecular theory (KMT) is a simple microscopic model that effectively explains the gas laws described in previous modules of this chapter.",
+      "Kinetic theory assumptions",
+      "university-physics-volume-2:m58392",
+      "There is a very large number N of molecules, all identical and each having mass m."
+    ],
+    [
+      "Colligative properties",
+      "chemistry-2e:m68783",
+      "These colligative properties include vapor pressure lowering, boiling point elevation, freezing point depression, and osmotic pressure.",
+      "Vapor pressure",
+      "university-physics-volume-2:m58388",
+      "Liquid in a closed container at a fixed temperature evaporates until the pressure of the gas reaches a certain value, called the vapor pressure"
+    ],
+    [
+      "Raoult’s law",
+      "chemistry-2e:m68783",
+      "Raoult’s law : The partial pressure exerted by any component of an ideal solution is equal to the vapor pressure of the pure component multiplied by its mole fraction in the solution.",
+      "Vapor pressure",
+      "university-physics-volume-2:m58388",
+      "Liquid in a closed container at a fixed temperature evaporates until the pressure of the gas reaches a certain value, called the vapor pressure"
+    ],
+    [
+      "Boiling point",
+      "chemistry-2e:m68768",
+      "The boiling point of a liquid is the temperature at which its equilibrium vapor pressure is equal to the pressure exerted on the liquid by its gaseous surroundings.",
+      "Vapor pressure",
+      "university-physics-volume-2:m58388",
+      "Liquid in a closed container at a fixed temperature evaporates until the pressure of the gas reaches a certain value, called the vapor pressure"
+    ],
+    [
+      "Supercritical CO2 decaffeination",
+      "chemistry-2e:m68769",
+      "Supercritical carbon dioxide extraction of steamed coffee beans removes 97−99% of the caffeine, leaving coffee’s flavor and aroma compounds intact.",
+      "Critical point",
+      "university-physics-volume-2:m58388",
+      "The boiling point curve ends at a certain point called the critical point"
+    ],
+    [
+      "Decompression sickness",
+      "chemistry-2e:m68782",
+      "As the diver ascends to the surface of the water, the ambient pressure decreases and the dissolved gases becomes less soluble.",
+      "Pressure at depth",
+      "university-physics-volume-1:m58353",
+      "The pressure at a depth in a fluid of constant density is equal to the pressure of the atmosphere plus the pressure due to the weight of the fluid, or p = p_(0) + ρ h g ,"
+    ],
+    [
+      "Scuba diving pressure with depth",
+      "chemistry-2e:m68751",
+      "Every 33 feet of salt water represents 1 ATA of pressure in addition to 1 ATA of pressure from the atmosphere at sea level.",
+      "Pressure at depth",
+      "university-physics-volume-1:m58353",
+      "The pressure at a depth in a fluid of constant density is equal to the pressure of the atmosphere plus the pressure due to the weight of the fluid, or p = p_(0) + ρ h g ,"
+    ],
+    [
+      "Fraction submerged",
+      "university-physics-volume-1:m58356",
+      "The extent to which a floating object is submerged depends on how the object’s density compares to the density of the fluid.",
+      "density",
+      "chemistry-2e:m68670",
+      "The density (d) of a substance is an intensive property that is defined as the ratio of its mass (m) to its volume (V)."
+    ],
+    [
+      "Surface tension",
+      "chemistry-2e:m68764",
+      "Surface tension is defined as the energy required to increase the surface area of a liquid, or the force required to increase the length of a liquid surface by a given amount.",
+      "work",
+      "university-physics-volume-1:m58719",
+      "work is done on an object when energy is transferred to the object."
+    ],
+    [
+      "London dispersion force",
+      "chemistry-2e:m68761",
+      "This attractive force is called the London dispersion force in honor of German-born American physicist Fritz London who, in 1928, first explained it.",
+      "Induced dipole",
+      "university-physics-volume-2:m58418",
+      "The result is a new charge distribution of the atom, and therefore, an induced dipole moment"
+    ],
+    [
+      "Amphiphilic molecules",
+      "chemistry-2e:m68784",
+      "Molecules such as this are termed amphiphilic since they have both a hydrophobic (“water-fearing”) part and a hydrophilic (“water-loving”) part.",
+      "Polar vs nonpolar molecules",
+      "university-physics-volume-2:m58452",
+      "There is a net separation of positive and negative charges in an isolated polar molecule, whereas there is no charge separation in an isolated nonpolar molecule"
+    ],
+    [
+      "Metalloids as semiconductors",
+      "chemistry-2e:m68831",
+      "These elements look metallic; however, they do not conduct electricity as well as metals so they are semiconductors.",
+      "semiconductor band gap",
+      "university-physics-volume-3:m58599",
+      "A semiconductor has a similar energy structure to an insulator except it has a relatively small energy gap between the lowest completely filled band and the next available unfilled band."
+    ],
+    [
+      "X-ray crystallography",
+      "chemistry-2e:m68773",
+      "The size of the unit cell and the arrangement of atoms in a crystal may be determined from measurements of the diffraction of X-rays by the crystal, termed X-ray crystallography .",
+      "Bragg equation",
+      "university-physics-volume-3:m58664",
+      "m λ = 2 d sin θ , m = 1 , 2 , 3 .. ."
+    ],
+    [
+      "Covalent network solids",
+      "chemistry-2e:m68770",
+      "Covalent network solids include crystals of diamond, silicon, some other nonmetals, and some covalent compounds such as silicon dioxide (sand) and silicon carbide (carborundum, the abrasive on sandpaper).",
+      "covalent bonding in diamond",
+      "university-physics-volume-3:m58594",
+      "covalent bonds are responsible for holding carbon atoms together in diamond crystals."
+    ],
+    [
+      "Metallic solids",
+      "chemistry-2e:m68770",
+      "Metallic solids such as crystals of copper, aluminum, and iron are formed by metal atoms ().",
+      "metallic bonding",
+      "university-physics-volume-3:m58594",
+      "Bonding is due to the attractive forces between the positive ions and the conduction electrons."
+    ],
+    [
+      "Line spectra",
+      "chemistry-2e:m68729",
+      "In contrast to continuous spectra, light can also occur as discrete or line spectra having very narrow line widths interspersed throughout the spectral regions",
+      "energy quantization in a box",
+      "university-physics-volume-3:m58580",
+      "A particle bound to a one-dimensional box can only have certain discrete (quantized) values of energy."
+    ],
+    [
+      "Bohr energy levels",
+      "chemistry-2e:m68732",
+      "Instead of allowing for continuous values of energy, Bohr assumed the energies of these electron orbitals were quantized:",
+      "energy quantization in a box",
+      "university-physics-volume-3:m58580",
+      "A particle bound to a one-dimensional box can only have certain discrete (quantized) values of energy."
+    ],
+    [
+      "Balancing nuclear equations",
+      "chemistry-2e:m68852",
+      "The sum of the mass numbers of the reactants equals the sum of the mass numbers of the products. The sum of the charges of the reactants equals the sum of the charges of the products.",
+      "charge conservation",
+      "university-physics-volume-3:m58770",
+      "No known physical processes violate charge conservation."
+    ],
+    [
+      "Hydrogen ground-state energy",
+      "university-physics-volume-3:m58764",
+      "E_(1) = − E_(0) = −13.6 eV",
+      "Ionization energy",
+      "chemistry-2e:m68735",
+      "The amount of energy required to remove the most loosely bound electron from a gaseous atom in its ground state is called its first ionization energy"
+    ],
+    [
+      "Rydberg formula",
+      "university-physics-volume-3:m58764",
+      "(1)/(λ) = R_(H) ( (1)/(n_(f)^(2)) − (1)/(n_(i)^(2)) )",
+      "Line spectra",
+      "chemistry-2e:m68729",
+      "In contrast to continuous spectra, light can also occur as discrete or line spectra having very narrow line widths interspersed throughout the spectral regions"
+    ],
+    [
+      "Matter waves explain Bohr quantization",
+      "university-physics-volume-3:m58765",
+      "Providing a physical explanation for Bohr’s quantization condition is a convincing theoretical argument for the existence of matter waves.",
+      "Bohr model",
+      "chemistry-2e:m68732",
+      "Bohr assumed that the electron orbiting the nucleus would not normally emit any radiation (the stationary state hypothesis), but it would emit or absorb a photon if it moved to a different orbit."
+    ],
+    [
+      "DNA structure by X-ray diffraction",
+      "university-physics-volume-3:m58664",
+      "Using X-ray diffraction data produced by Rosalind Franklin, they were the first to model the double-helix structure of DNA",
+      "X-ray crystallography",
+      "chemistry-2e:m68773",
+      "The size of the unit cell and the arrangement of atoms in a crystal may be determined from measurements of the diffraction of X-rays by the crystal, termed X-ray crystallography ."
+    ],
+    [
+      "Space-time interval",
+      "university-physics-volume-3:m58568",
+      "Δ s^(2) = ( Δ x )^(2) + ( Δ y )^(2) + ( Δ z )^(2) − ( c Δ t )^(2)",
+      "distance between two points in space",
+      "calculus-volume-3:b011",
+      "The distance d between points (x1, y1, z1) and (x2, y2, z2) is given by the formula"
+    ],
+    [
+      "Curved space-time",
+      "university-physics-volume-1:m58352",
+      "Only empty space is flat. The presence of mass—or energy, since relativity does not distinguish between the two—distorts or curves space and time, or space-time, around it.",
+      "space-time interval",
+      "university-physics-volume-3:m58568",
+      "Δ s^(2) = ( Δ x )^(2) + ( Δ y )^(2) + ( Δ z )^(2) − ( c Δ t )^(2)"
+    ],
+    [
+      "Second postulate of special relativity",
+      "university-physics-volume-3:m58556",
+      "Light travels in a vacuum with the same speed c in any direction in all inertial frames.",
+      "Speed of light from mu0 and eps0",
+      "university-physics-volume-2:m58498",
+      "The speed of the electromagnetic wave in free space is therefore given in terms of the permeability and the permittivity of free space by"
+    ],
+    [
+      "First postulate of special relativity",
+      "university-physics-volume-3:m58556",
+      "The laws of physics are the same in all inertial frames of reference.",
+      "inertial reference frame",
+      "university-physics-volume-1:m58296",
+      "an inertial reference frame is a reference frame in which Newton’s first law is valid."
+    ],
+    [
+      "Relativistic Doppler effect",
+      "university-physics-volume-3:m58570",
+      "λ_(obs) = λ_(s) sqrt((1 + (v)/(c))/(1 − (v)/(c)))",
+      "Doppler shift formula",
+      "university-physics-volume-1:m58381",
+      "f_(o) = f_(s) ( (v ± v_(o))/(v ∓ v_(s)) ) ,"
+    ],
+    [
+      "Rest mass",
+      "university-physics-volume-3:m58571",
+      "m is the mass of the object as measured by a person at rest relative to the object",
+      "mass as intrinsic property",
+      "university-physics-volume-1:m58298",
+      "Mass is an intrinsic property of an object: It is a quantity of matter."
+    ],
+    [
+      "Energy-momentum relation",
+      "university-physics-volume-3:m58572",
+      "E^(2) = ( p c )^(2) + ( m c^(2) )^(2)",
+      "momentum",
+      "university-physics-volume-1:m58318",
+      "The momentum p of an object is the product of its mass and its velocity"
+    ],
+    [
+      "Compton effect",
+      "university-physics-volume-3:m58763",
+      "The Compton effect is the term used for an unusual result observed when X-rays are scattered on some materials.",
+      "law of conservation of momentum",
+      "university-physics-volume-1:m58320",
+      "The total momentum of a closed system is conserved"
+    ],
+    [
+      "Photoelectric equation",
+      "university-physics-volume-3:m58762",
+      "K_(max) = h f − ϕ",
+      "Planck quantization",
+      "chemistry-2e:m68729",
+      "E = n h ν , n = 1 , 2 , 3 , . . ."
+    ],
+    [
+      "Polarization",
+      "university-physics-volume-3:m58525",
+      "Polarization is the attribute that a wave’s oscillations do have a definite direction relative to the direction of propagation of the wave.",
+      "EM wave transverse nature",
+      "university-physics-volume-2:m58498",
+      "The electromagnetic wave is therefore a transverse wave, with its oscillating electric and magnetic fields perpendicular to its direction of propagation."
+    ],
+    [
+      "Vapor pressure",
+      "university-physics-volume-2:m58388",
+      "Liquid in a closed container at a fixed temperature evaporates until the pressure of the gas reaches a certain value, called the vapor pressure",
+      "Clausius-Clapeyron equation",
+      "chemistry-2e:m68768",
+      "The quantitative relation between a substance’s vapor pressure and its temperature is described by the Clausius-Clapeyron equation :"
+    ],
+    [
+      "Radiation",
+      "university-physics-volume-2:m58389",
+      "Heat transfer by radiation occurs when microwaves, infrared radiation, visible light, or another form of electromagnetic radiation is emitted or absorbed.",
+      "Electromagnetic radiation",
+      "chemistry-2e:m68729",
+      "electromagnetic waves consist of an electric field oscillating in step with a perpendicular magnetic field, both of which are perpendicular to the direction of travel."
+    ],
+    [
+      "Brownian motion",
+      "university-physics-volume-1:m58289",
+      "Brownian motion is a chaotic random motion of particles suspended in a fluid, resulting from collisions with the molecules of the fluid.",
+      "Diffusion",
+      "chemistry-2e:m68754",
+      "this process by which molecules disperse in space in response to differences in concentration is called diffusion"
+    ],
+    [
+      "Thermal energy",
+      "university-physics-volume-1:m58661",
+      "Atoms and molecules inside all objects are in random motion. The internal kinetic energy from these random motions is called thermal energy",
+      "KMT postulate on temperature",
+      "chemistry-2e:m68758",
+      "The average kinetic energy of the gas molecules is proportional to the kelvin temperature of the gas."
+    ],
+    [
+      "Conservation of mechanical energy",
+      "university-physics-volume-1:m58314",
+      "The mechanical energy of a particle does not change if all the non-conservative forces that may act on it do no work.",
+      "law of conservation of energy",
+      "chemistry-2e:m68724",
+      "during a chemical or physical change, energy can be neither created nor destroyed, although it can be changed in form."
+    ],
+    [
+      "Power dissipated in a resistor",
+      "university-physics-volume-2:m58734",
+      "With a resistor, the voltage drop across the resistor is dissipated as heat.",
+      "Heat",
+      "chemistry-2e:m68724",
+      "Heat (q) is the transfer of thermal energy between two bodies at different temperatures."
+    ],
+    [
+      "Joule heating from lattice collisions",
+      "university-physics-volume-2:m58734",
+      "This increased kinetic energy is converted into thermal energy through collisions with the ions of the lattice structure of the conductor.",
+      "Thermal energy",
+      "university-physics-volume-1:m58661",
+      "Atoms and molecules inside all objects are in random motion. The internal kinetic energy from these random motions is called thermal energy"
+    ],
+    [
+      "Charge from current and time",
+      "chemistry-2e:m68827",
+      "The charge transferred, Q, by passage of a constant current, I, over a specified time interval, t, is then given by the simple mathematical product",
+      "Conventional current",
+      "university-physics-volume-2:m58729",
+      "The direction of conventional current is always represented in the direction that positive charge would flow"
+    ],
+    [
+      "Loop rule",
+      "university-physics-volume-2:m58455",
+      "Kirchhoff’s loop rule states that the algebraic sum of potential differences, including voltage supplied by the voltage sources and resistive elements, in any loop must be equal to zero.",
+      "law of conservation of energy",
+      "chemistry-2e:m68724",
+      "during a chemical or physical change, energy can be neither created nor destroyed, although it can be changed in form."
+    ],
+    [
+      "Isothermal process",
+      "university-physics-volume-2:m58399",
+      "An isothermal process is a change in the state of the system at a constant temperature.",
+      "Boyle’s law",
+      "chemistry-2e:m68751",
+      "Boyle’s law : The volume of a given amount of gas held at constant temperature is inversely proportional to the pressure under which it is measured."
+    ],
+    [
+      "Isobaric process",
+      "university-physics-volume-2:m58399",
+      "An isobaric process is a process where the pressure of the system does not change",
+      "Charles’s law",
+      "chemistry-2e:m68751",
+      "Charles’s law states that the volume of a given amount of gas is directly proportional to its temperature on the kelvin scale when the pressure is held constant."
+    ],
+    [
+      "Isochoric process",
+      "university-physics-volume-2:m58399",
+      "whereas an isochoric process is a process where the volume of the system does not change.",
+      "Amontons’s law",
+      "chemistry-2e:m68751",
+      "Under either name, it states that the pressure of a given amount of gas is directly proportional to its temperature on the kelvin scale when the volume is held constant."
+    ],
+    [
+      "Equipartition theorem",
+      "university-physics-volume-2:m58393",
+      "The energy of a thermodynamic system in equilibrium is partitioned equally among its degrees of freedom.",
+      "Heat capacity",
+      "chemistry-2e:m68724",
+      "The heat capacity (C) of a body of matter is the quantity of heat (q) it absorbs or releases when it experiences a temperature change (ΔT) of 1 degree Celsius (or equivalently, 1 kelvin)"
+    ],
+    [
+      "Maxwell-Boltzmann distribution",
+      "university-physics-volume-2:m58394",
+      "This predictable distribution of molecular speeds is known as the Maxwell-Boltzmann distribution",
+      "Kinetic molecular theory",
+      "chemistry-2e:m68758",
+      "The kinetic molecular theory (KMT) is a simple microscopic model that effectively explains the gas laws described in previous modules of this chapter."
+    ],
+    [
+      "Evaporative cooling (microscopic)",
+      "university-physics-volume-2:m58394",
+      "when some liquid evaporates, the molecules left behind have a lower average energy, and the liquid has a lower temperature.",
+      "Vapor pressure",
+      "chemistry-2e:m68768",
+      "The pressure exerted by the vapor in equilibrium with a liquid in a closed container at a given temperature is called the liquid’s vapor pressure (or equilibrium vapor pressure)."
+    ],
+    [
+      "Thermodynamic system",
+      "university-physics-volume-2:m58395",
+      "A thermodynamic system includes anything whose thermodynamic properties are of interest.",
+      "System and surroundings",
+      "chemistry-2e:m68726",
+      "the heat produced or consumed in the reaction (the “system”), q_(reaction), plus the heat absorbed or lost by the solution (the “surroundings”), q_(solution), must add up to zero"
+    ],
+    [
+      "Equation of state",
+      "university-physics-volume-2:m58395",
+      "The relationship between these three basic properties of the system is called the equation of state of the system",
+      "Ideal gas law",
+      "chemistry-2e:m68751",
+      "Combining these four laws yields the ideal gas law , a relation between the pressure, volume, temperature, and number of moles of a gas:"
+    ],
+    [
+      "Irreversible process",
+      "university-physics-volume-2:m58403",
+      "An irreversible process is what we encounter in reality almost all the time.",
+      "Spontaneous process",
+      "chemistry-2e:m68816",
+      "A spontaneous process is one that occurs naturally under certain conditions."
+    ],
+    [
+      "Carnot principle",
+      "university-physics-volume-2:m58406",
+      "No engine working between two reservoirs at constant temperatures can have a greater efficiency than a reversible engine.",
+      "Second law of thermodynamics",
+      "chemistry-2e:m68818",
+      "These results lead to a profound statement regarding the relation between entropy and spontaneity known as the second law of thermodynamics : all spontaneous changes cause an increase in the entropy of the universe."
+    ],
+    [
+      "Radiation pressure",
+      "university-physics-volume-2:m58501",
+      "This force occurs because electromagnetic waves contain and transport momentum.",
+      "momentum",
+      "university-physics-volume-1:m58318",
+      "The momentum p of an object is the product of its mass and its velocity"
+    ],
+    [
+      "Wave function",
+      "university-physics-volume-1:m58369",
+      "The wave function modeling a sinusoidal wave, allowing for an initial phase shift ϕ , is y ( x , t ) = A sin ( k x ∓ ω t + ϕ )",
+      "general sine function",
+      "calculus-volume-1:b005",
+      "In Figure 1.35, the constant α causes a horizontal or phase shift. The factor B changes the period."
+    ],
+    [
+      "Harmonics on a string",
+      "university-physics-volume-1:m58373",
+      "The equations for the wavelength and the frequency can be summarized as: λ_(n) = (2)/(n) L n = 1 , 2 , 3 , 4 , 5 ... f_(n) = n (v)/(2 L) = n f_(1) n = 1 , 2 , 3 , 4 , 5 ...",
+      "periodic function",
+      "calculus-volume-1:b005",
+      "The period of a function f is defined to be the smallest positive value p such that f(x + p) = f(x) for all values x in the domain of f."
+    ],
+    [
+      "Velocity projection in SHM",
+      "university-physics-volume-1:m58363",
+      "The x-component of the velocity is equal to the velocity of the block on the spring.",
+      "derivative of sine and cosine",
+      "calculus-volume-1:b021",
+      "The derivative of the sine function is the cosine and the derivative of the cosine function is the negative sine."
+    ],
+    [
+      "Period of a mass-spring oscillator",
+      "university-physics-volume-1:m58361",
+      "The angular frequency depends only on the force constant and the mass, and not the amplitude. The angular frequency is defined as ω = 2 π / T , which yields an equation for the period of the motion:",
+      "second-order linear differential equation",
+      "calculus-volume-3:b054",
+      "A second-order differential equation is linear if it can be written in the form"
+    ],
+    [
+      "Huygens's principle",
+      "university-physics-volume-3:m58523",
+      "Huygens’s principle states that every point on a wave front is a source of wavelets that spread out in the forward direction at the same speed as the wave itself.",
+      "Wave",
+      "university-physics-volume-1:m58368",
+      "A wave is a disturbance that propagates, or moves from the place it was created. There are three basic types of waves: mechanical waves, electromagnetic waves, and matter waves."
+    ],
+    [
+      "Diffraction",
+      "university-physics-volume-3:m58523",
+      "The bending of a wave around the edges of an opening or an obstacle is called diffraction.",
+      "Superposition of mechanical waves",
+      "university-physics-volume-1:m58372",
+      "the resulting position of the mass element of the medium, at that point, is the algebraic sum of the position due to the individual waves."
+    ],
+    [
+      "Double-slit constructive condition",
+      "university-physics-volume-3:m58538",
+      "d sin θ = m λ , for m = 0 , ± 1 , ± 2 , ± 3 ,… (constructive interference)",
+      "Constructive interference",
+      "university-physics-volume-1:m58372",
+      "Because the disturbances add, constructive interference produces a wave that has twice the amplitude of the individual waves, but has the same wavelength."
+    ],
+    [
+      "Phasor diagram for diffraction",
+      "university-physics-volume-3:m58544",
+      "the phasor diagram approaches a circular arc of length N Δ E_(0) and radius r",
+      "Phasor diagrams",
+      "university-physics-volume-2:m58485",
+      "Graphical representations of the phase relationships between current and voltage are often useful in the analysis of ac circuits."
+    ],
+    [
+      "Speed of light from mu0 and eps0",
+      "university-physics-volume-2:m58498",
+      "The speed of the electromagnetic wave in free space is therefore given in terms of the permeability and the permittivity of free space by",
+      "speed of light in vacuum",
+      "university-physics-volume-3:m58505",
+      "The speed of light in a vacuum c is one of the fundamental constants of physics."
+    ],
+    [
+      "Heisenberg estimate in beta decay",
+      "university-physics-volume-3:m58610",
+      "According to the Heisenberg uncertainty principle in Quantum Mechanics, the uncertainty of the momentum of the electron is",
+      "Heisenberg uncertainty principle",
+      "chemistry-2e:m68733",
+      "It is fundamentally impossible to determine simultaneously and exactly both the momentum and the position of a particle."
+    ],
+    [
+      "PET annihilation photons",
+      "university-physics-volume-3:m58614",
+      "When a positron encounters an electron, these particle annihilate to produce two gamma-ray photons.",
+      "law of conservation of momentum",
+      "university-physics-volume-1:m58320",
+      "The total momentum of a closed system is conserved"
+    ],
+    [
+      "Radiation dose rad",
+      "university-physics-volume-3:m58614",
+      "One rad is equal to 1/100 of a joule of nuclear energy deposited per kilogram of tissue",
+      "joule",
+      "chemistry-2e:m68724",
+      "The SI unit of heat, work, and energy is the joule. A joule (J) is defined as the amount of energy used when a force of 1 newton moves an object 1 meter."
+    ],
+    [
+      "DNA damage by radiation",
+      "university-physics-volume-3:m58614",
+      "Nuclear radiation can alter the structural features of the DNA chain, leading to changes in the genetic code.",
+      "Ionizing radiation",
+      "chemistry-2e:m68858",
+      "Ionizing radiation, however, may cause much more severe damage by breaking bonds or removing electrons in biological molecules, disrupting their structure and function."
+    ],
+    [
+      "Momentum conservation in annihilation",
+      "university-physics-volume-3:m58770",
+      "The annihilation of an electron and positron at rest, for example, cannot produce just one photon because this violates the conservation of linear momentum.",
+      "law of conservation of momentum",
+      "university-physics-volume-1:m58320",
+      "The total momentum of a closed system is conserved"
+    ],
+    [
+      "Baryon number conservation",
+      "university-physics-volume-3:m58770",
+      "The baryon number has the value B = + 1 for baryons, –1 for antibaryons, and 0 for all other particles.",
+      "Balancing nuclear equations",
+      "chemistry-2e:m68852",
+      "The sum of the mass numbers of the reactants equals the sum of the mass numbers of the products. The sum of the charges of the reactants equals the sum of the charges of the products."
+    ],
+    [
+      "Five quantum numbers for electron state",
+      "university-physics-volume-3:m58586",
+      "A complete specification of the state of an electron in a hydrogen atom requires five quantum numbers",
+      "Pauli exclusion principle",
+      "chemistry-2e:m68733",
+      "No two electrons in the same atom can have exactly the same set of all the four quantum numbers."
+    ],
+    [
+      "Hund's rule",
+      "chemistry-2e:m68734",
+      "the lowest-energy configuration for an atom with electrons within a set of degenerate orbitals is that having the maximum number of unpaired electrons.",
+      "Pauli exclusion principle",
+      "university-physics-volume-3:m58587",
+      "No two electrons in an atom can have the same values for all four quantum numbers ( n , l , m , m_(s) ) ."
+    ],
+    [
+      "Principal quantum number",
+      "chemistry-2e:m68733",
+      "The principal quantum number defines the location of the energy level.",
+      "principal quantum number and energy",
+      "university-physics-volume-3:m58584",
+      "The principal quantum number n is associated with the total energy of the electron, E_(n)."
+    ],
+    [
+      "Radial probability density function",
+      "university-physics-volume-3:m58584",
+      "Here P(r) is called the radial probability density function (a probability per unit length).",
+      "Born probability interpretation",
+      "chemistry-2e:m68733",
+      "The square of the magnitude of a wavefunction ∣ ψ ∣^(2) describes the probability of the quantum particle being present near a certain location in space."
+    ],
+    [
+      "Magnetic moment proportional to L",
+      "university-physics-volume-3:m58585",
+      "Combining these two equations, we have μ = ( (e)/(2 m_(e)) ) L .",
+      "Angular momentum of a particle",
+      "university-physics-volume-1:m58336",
+      "The angular momentum l^(→) of a particle is defined as the cross-product of r^(→) and p^(→), and is perpendicular to the plane containing r^(→) and p^(→) :"
+    ],
+    [
+      "Bohr magneton",
+      "university-physics-volume-3:m58585",
+      "The quantity μ_(B) is a fundamental unit of magnetism called the Bohr magneton",
+      "Magnetic dipole moment",
+      "university-physics-volume-2:m58743",
+      "A closed-current loop is commonly referred to as a magnetic dipole and the term IA is known as its magnetic dipole moment μ ."
+    ],
+    [
+      "Spin magnetic moment",
+      "university-physics-volume-3:m58586",
+      "in vector form, the spin magnetic moment is μ^(→) = ( (e)/(m_(e)) ) S^(→)",
+      "Magnetic dipole moment",
+      "university-physics-volume-2:m58743",
+      "A closed-current loop is commonly referred to as a magnetic dipole and the term IA is known as its magnetic dipole moment μ ."
+    ],
+    [
+      "Hydrogen atom separation of variables",
+      "university-physics-volume-3:m58584",
+      "due to the spherical symmetry of U(r), this equation reduces to three simpler equations",
+      "partial differential equation",
+      "calculus-volume-3:b027",
+      "A partial differential equation is an equation that involves an unknown function of more than one independent variable and one or more of its partial derivatives."
+    ],
+    [
+      "Partial derivative prerequisite",
+      "university-physics-volume-3:m58579",
+      "Recall from Oscillations that a partial derivative is closely related to an ordinary derivative, but involves functions of more than one variable.",
+      "partial derivative",
+      "calculus-volume-3:b027",
+      "Then the partial derivative of f with respect to x, written as ∂f /∂x, or fx, is defined as"
+    ],
+    [
+      "Energy quantization from boundary conditions",
+      "university-physics-volume-3:m58580",
+      "Energy quantization is a consequence of the boundary conditions.",
+      "boundary-value problem",
+      "calculus-volume-3:b054",
+      "These conditions are called boundary conditions, and finding the solution to the differential equation that satisfies the boundary conditions is called solving a boundary-value problem."
+    ],
+    [
+      "Finite square potential barrier",
+      "university-physics-volume-3:m58582",
+      "A finite-height square barrier is described by the following potential-energy function",
+      "piecewise-defined function",
+      "calculus-volume-1:b003",
+      "Some functions are defined using different equations for different parts of their domain. These types of functions are known as piecewise-defined functions."
+    ],
+    [
+      "Iterative process",
+      "calculus-volume-1:b036",
+      "This type of process, where each xn is defined in terms of xn −1 by repeating the same function, is an example of an iterative process.",
+      "recurrence relation",
+      "calculus-volume-2:b039",
+      "In a recurrence relation, one term (or more) of the sequence is given explicitly, and subsequent terms are defined in terms of earlier terms in the sequence."
+    ],
+    [
+      "Inscribed rectangle in an ellipse",
+      "calculus-volume-1:b034",
+      "A rectangle is to be inscribed in the ellipse",
+      "ellipse definition by foci",
+      "calculus-volume-2:b057",
+      "An ellipse is the set of all points for which the sum of their distances from two fixed points (the foci) is constant."
+    ],
+    [
+      "Substitution for a² − x²",
+      "calculus-volume-2:b025",
+      "Make the substitution x = asinθ and dx = acosθdθ.",
+      "Pythagorean identity",
+      "calculus-volume-1:b005",
+      "sin2 θ + cos2 θ = 1"
+    ],
+    [
+      "Partial fraction decomposition",
+      "calculus-volume-2:b026",
+      "the method of partial fraction decomposition, which allows us to decompose rational functions into sums of simpler, more easily integrated rational functions.",
+      "rational function",
+      "calculus-volume-1:b004",
+      "Just as rational numbers are quotients of integers, rational functions are quotients of polynomials."
+    ],
+    [
+      "Chain-rule derivative",
+      "calculus-volume-2:b007",
+      "Specifically, this method helps us find antiderivatives when the integrand is the result of a chain-rule derivative.",
+      "chain rule",
+      "calculus-volume-1:b022",
+      "Let f and g be functions. For all x in the domain of g for which g is differentiable at x and f is differentiable at g(x), the derivative of the composite function"
+    ],
+    [
+      "Integration by substitution",
+      "calculus-volume-2:b007",
+      "The method is called substitution because we substitute part of the integrand with the variable u and part of the integrand with du.",
+      "chain rule",
+      "calculus-volume-1:b022",
+      "Let f and g be functions. For all x in the domain of g for which g is differentiable at x and f is differentiable at g(x), the derivative of the composite function"
+    ],
+    [
+      "Improper integrals",
+      "calculus-volume-2:b029",
+      "Integrals of these types are called improper integrals.",
+      "limit at infinity",
+      "calculus-volume-1:b033",
+      "If the values of f(x) become arbitrarily close to L as x becomes sufficiently large, we say the function f has a limit at infinity and write"
+    ],
+    [
+      "Convergence of improper integral",
+      "calculus-volume-2:b029",
+      "In each case, if the limit exists, then the improper integral is said to converge.",
+      "limit at infinity",
+      "calculus-volume-1:b033",
+      "If the values of f(x) become arbitrarily close to L as x becomes sufficiently large, we say the function f has a limit at infinity and write"
+    ],
+    [
+      "L'Hôpital's rule for sequence limits",
+      "calculus-volume-2:b039",
+      "Since 2x →∞and x2 →∞as x →∞, apply L’Hôpital’s rule and write",
+      "L’Hôpital’s rule for 0/0",
+      "calculus-volume-1:b035",
+      "Note that L’Hôpital’s rule states we can calculate the limit of a quotient f g by considering the limit of the quotient of the derivatives f′ g′."
+    ],
+    [
+      "Differential equation",
+      "calculus-volume-2:b032",
+      "A differential equation is an equation involving an unknown function y = f(x) and one or more of its derivatives.",
+      "derivative function",
+      "calculus-volume-1:b018",
+      "The derivative function, denoted by f′, is the function whose domain consists of those values of x such that the following limit exists"
+    ],
+    [
+      "Taylor series",
+      "calculus-volume-2:b049",
+      "This power series for f is known as the Taylor series for f at a.",
+      "higher-order derivatives",
+      "calculus-volume-1:b018",
+      "The new function obtained by differentiating the derivative is called the second derivative."
+    ],
+    [
+      "Gradient as dot product",
+      "calculus-volume-3:b030",
+      "The right-hand side of Equation 4.37 is equal to fx (x, y)cos θ + fy(x, y)sin θ, which can be written as the dot product of two vectors.",
+      "scalar product",
+      "university-physics-volume-1:m58280",
+      "The scalar product is also called the dot product because of the dot notation that indicates it."
+    ],
+    [
+      "Change of variables for double integrals",
+      "calculus-volume-3:b041",
+      "Let T(u, v) = (x, y) where x = g(u, v) and y = h(u, v) be a one-to-one C1 transformation, with a nonzero Jacobian on the interior of the region S in the uv-plane; it maps S into the region R in the xy-plane.",
+      "Substitution in definite integrals",
+      "calculus-volume-2:b007",
+      "However, using substitution to evaluate a definite integral requires a change to the limits of integration."
+    ],
+    [
+      "Converting a double integral to polar coordinates",
+      "calculus-volume-3:b037",
+      "Another way to look at the polar double integral is to change the double integral in rectangular coordinates by substitution.",
+      "Integration by substitution",
+      "calculus-volume-2:b007",
+      "The method is called substitution because we substitute part of the integrand with the variable u and part of the integrand with du."
+    ],
+    [
+      "Vector surface integral",
+      "calculus-volume-3:b049",
+      "Let F be a continuous vector field with a domain that contains oriented surface S with unit normal vector N. The surface integral of F over S is",
+      "Magnetic flux",
+      "university-physics-volume-2:m58472",
+      "The magnetic flux is a measurement of the amount of magnetic field lines through a given surface area"
+    ],
+    [
+      "Gauss theorem for magnetism with divergence",
+      "university-physics-volume-2:m58496",
+      "The magnetic field flux through any closed surface is zero",
+      "divergence of a vector field",
+      "calculus-volume-3:b048",
+      "If F = 〈P, Q, R 〉is a vector field in ℝ3 and Px, Qy, and Rz all exist, then the divergence of F is defined by"
+    ],
+    [
+      "Static magnetic field is nonconservative",
+      "university-physics-volume-2:m58465",
+      "A fundamental property of a static magnetic field is that, unlike an electrostatic field, it is not conservative.",
+      "curl of a vector field",
+      "calculus-volume-3:b048",
+      "If F = 〈P, Q, R 〉is a vector field in ℝ3 , and Px, Qy, and Rz all exist, then the curl of F is defined by"
+    ],
+    [
+      "Instantaneous velocity as tangent",
+      "university-physics-volume-1:m58283",
+      "The instantaneous velocity of an object is the limit of the average velocity as the elapsed time approaches zero, or the derivative of x with respect to t",
+      "tangent line as limit of secants",
+      "calculus-volume-1:b010",
+      "The secant lines themselves approach a line that is called the tangent to the function f(x) at a"
+    ]
+  ]
+}

@@ -1,0 +1,6 @@
+.sources/
+.venv/
+corpus/
+__pycache__/
+*.tmp
+.packages*/
